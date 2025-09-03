@@ -1,0 +1,30 @@
+# Arquivos do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Ambientes virtuais
+.env/
+.venv/
+env/
+venv/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Saídas
+*.xlsx
+*.csv
+
+# Configurações locais
+.idea/
+.vscode/
